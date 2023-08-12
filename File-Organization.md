@@ -16,6 +16,8 @@ The flixel folder and openfl folders aren't too important unless you're doing sh
 
 This one is pretty easy, the first thing you'll probably notice is that theres no **data** folder.
 
-<img src="ttps://github.com/ItsDecoy/FE-Documentation/assets/87560023/974c0ac6-bf30-4abf-8c9d-7a0e5589a24d" width="750"/></a>
+<img src="https://github.com/ItsDecoy/FE-Documentation/assets/87560023/974c0ac6-bf30-4abf-8c9d-7a0e5589a24d" width="750"/></a>
 
 All chart files go inside of the **_songs_** folder. (for example if i wanted to put the bopeebo chart in i'd put it in the bopeebo folder inside songs)
+
+<img src="https://github.com/ItsDecoy/FE-Documentation/assets/87560023/0a55b805-ff49-4465-a2ce-186e118411d1" width="750"/></a>
