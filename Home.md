@@ -1,4 +1,4 @@
-Welcome to the FE-Documentation wiki!
+Heres the actual documentation this is where the Docs Are
 
 
 This wiki will explain the basics of Forever Engine, in a (hopefully) easy to understand way.
