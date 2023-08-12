@@ -11,3 +11,11 @@ Your **meta** folder will have all the shit that happens behind the scenes, your
 <img src="https://github.com/ItsDecoy/FE-Documentation/assets/87560023/592a96fd-2e16-45ca-806e-2bb2465fb37f" width="750"/></a>
 
 The flixel folder and openfl folders aren't too important unless you're doing shaders, in which your openfl folder is where you'll store them.
+
+# Where to go (Assets)
+
+This one is pretty easy, the first thing you'll probably notice is that theres no **data** folder.
+
+<img src="ttps://github.com/ItsDecoy/FE-Documentation/assets/87560023/974c0ac6-bf30-4abf-8c9d-7a0e5589a24d" width="750"/></a>
+
+All chart files go inside of the **_songs_** folder. (for example if i wanted to put the bopeebo chart in i'd put it in the bopeebo folder inside songs)
