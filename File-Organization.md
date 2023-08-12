@@ -9,3 +9,5 @@ for example everything that happens visually in game will be in **gameObjects**.
 Your **meta** folder will have all the shit that happens behind the scenes, your states, substates, etc.
 
 <img src="https://github.com/ItsDecoy/FE-Documentation/assets/87560023/592a96fd-2e16-45ca-806e-2bb2465fb37f" width="750"/></a>
+
+The flixel folder and openfl folders aren't too important unless you're doing shaders, in which your openfl folder is where you'll store them.
